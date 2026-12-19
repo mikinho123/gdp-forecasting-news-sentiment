@@ -1,0 +1,3 @@
+https://www.kaggle.com/datasets/sarthmirashi07/us-macroeconomic-data
+https://www.kaggle.com/datasets/xavier14/oecd-macroeconomic-data/data?select=ULC_EEQ_16082019143800447.csv
+https://www.kaggle.com/datasets/thedevastator/cnbc-business-and-financial-news-dataset-450k
